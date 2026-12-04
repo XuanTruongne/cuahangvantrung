@@ -120,11 +120,11 @@ const handler = async (req: Request): Promise<Response> => {
       </html>
     `;
 
-    console.log("Sending email to truongnguyen6560@gmail.com");
+    console.log("Sending email to vantrungcuahang@gmail.com");
 
     const emailResponse = await resend.emails.send({
       from: "Văn Trung <onboarding@resend.dev>",
-      to: ["truongnguyen6560@gmail.com"],
+      to: ["vantrungcuahang@gmail.com"],
       subject: `[Văn Trung] ${actionLabel} - ${data.full_name}`,
       html: emailHtml,
     });

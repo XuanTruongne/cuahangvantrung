@@ -99,8 +99,8 @@ const Contact = () => {
   }, {
     icon: Mail,
     title: "Email",
-    content: "trungnguyen0916151266@gmail.com",
-    href: "mailto:trungnguyen0916151266@gmail.com",
+    content: "vantrungcuahang@gmail.com",
+    href: "mailto:vantrungcuahang@gmail.com",
     isLink: true
   }, {
     icon: Clock,
