@@ -25,7 +25,7 @@ const services = [{
   id: "bao-tri",
   icon: Settings,
   title: "Bảo trì định kỳ",
-  description: "Gói bảo trì định kỳ giúp thiết bị luôn hoạt động ổn định, kéo dài tuổi thọ.",
+  description: "Bảo trì định kỳ giúp thiết bị luôn hoạt động ổn định, kéo dài tuổi thọ trong quá trình sử dụng.",
   color: "bg-purple-500"
 }];
 export function ServicesSection() {
