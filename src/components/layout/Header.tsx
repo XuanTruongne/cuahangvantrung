@@ -1,8 +1,9 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X, Phone, Cog } from "lucide-react";
+import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import logoAsset from "@/assets/van-trung-logo.png.asset.json";
 const navLinks = [{
   name: "Trang chủ",
   path: "/"
@@ -41,8 +42,8 @@ export function Header() {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 bg-primary rounded-md flex items-center justify-center group-hover:scale-105 transition-transform">
-              <Cog className="w-6 h-6 text-primary-foreground" />
+            <div className="w-10 h-10 rounded-md overflow-hidden bg-background flex items-center justify-center group-hover:scale-105 transition-transform">
+              <img src={logoAsset.url} alt="Logo Văn Trung" className="w-full h-full object-contain" />
             </div>
             <div className="flex flex-col">
               <span className="font-display text-xl leading-none text-primary font-bold">
