@@ -143,7 +143,7 @@ VĂN TRUNG</span>
                     <div>
                       <h4 className="font-semibold text-foreground mb-1">Điện thoại</h4>
                       <a className="text-primary hover:underline" href="tel:0819516052">
-                        0819516052
+                        0916 151 255 - 081 951 6052
                       </a>
                     </div>
                   </div>
@@ -153,8 +153,8 @@ VĂN TRUNG</span>
                     </div>
                     <div>
                       <h4 className="font-semibold text-foreground mb-1">Email</h4>
-                      <a className="text-primary hover:underline" href="mailto:\u200Btrungnguyen0916151266@gmail.com">
-                        ​trungnguyen0916151266@gmail.com
+                      <a className="text-primary hover:underline" href="mailto:vantrungcuahang@gmail.com">
+                        vantrungcuahang@gmail.com
                       </a>
                     </div>
                   </div>
@@ -165,7 +165,7 @@ VĂN TRUNG</span>
                     <div>
                       <h4 className="font-semibold text-foreground mb-1">Giờ làm việc</h4>
                       <p className="text-muted-foreground">
-                        7:00 - 18:00 (Thứ 2 - Thứ 7)
+                        7:00 - 17:30 (Thứ 2 - Thứ 7)
                       </p>
                     </div>
                   </div>
