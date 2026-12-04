@@ -105,19 +105,19 @@ export function Footer() {
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-primary flex-shrink-0" />
                 <a href="tel:0819516052" className="text-sm transition-colors text-white hover:text-primary">
-                  0819 516 052  
+                  0916 151 255 - 081 951 6052
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-primary flex-shrink-0" />
-                <a href="mailto:trungnguyen0916151266@gmail.com" className="text-sm transition-colors text-white hover:text-primary">
-                  ​trungnguyen0916151266@gmail.com
+                <a href="mailto:vantrungcuahang@gmail.com" className="text-sm transition-colors text-white hover:text-primary">
+                  vantrungcuahang@gmail.com
                 </a>
               </li>
               <li className="flex items-center gap-3 group">
                 <Clock className="w-5 h-5 text-primary flex-shrink-0" />
                 <span className="text-sm text-white group-hover:text-primary transition-colors">
-                  7:00 - 18:00 (T2 - T7)
+                  7:00 - 17:30 (T2 - T7)
                 </span>
               </li>
             </ul>

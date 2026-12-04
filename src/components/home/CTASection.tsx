@@ -39,7 +39,7 @@ export function CTASection() {
                 <Phone className="w-6 h-6" />
                 <div className="text-left">
                   <div className="text-sm opacity-80">Hotline</div>
-                  <div className="font-display text-xl">0819 516052 </div>
+                  <div className="font-display text-xl"><span className="block">0916 151 255</span>081 951 6052</div>
                 </div>
               </motion.a>
               <motion.div whileHover={{
