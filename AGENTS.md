@@ -1,0 +1,1 @@
+Apply database schema changes through Lovable Database migrations and retain their generated Drizzle artifacts so repository history matches the deployed schema.
